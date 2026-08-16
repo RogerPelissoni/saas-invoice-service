@@ -1,0 +1,14 @@
+{
+  "name": "saas-invoice-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microsserviço de estudo, em Node.js, totalmente separado do saas-api (Laravel). Consome eventos de baixa de conta publicados no RabbitMQ e 'envia' (fake) uma nota fiscal por e-mail. Existe só para demonstrar por que mensageria faz sentido quando há mais de um serviço/linguagem envolvido.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "nodemailer": "^6.9.14"
+  }
+}
